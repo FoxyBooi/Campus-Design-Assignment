@@ -18,7 +18,9 @@ docker build -t custom-waf:latest ./images/modsec
 
 ### 3. Run
 
+```
 sudo clab deploy -t lab.clab.yml
+```
 
 ### 4. Test
 

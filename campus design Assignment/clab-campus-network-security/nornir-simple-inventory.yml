@@ -1,0 +1,56 @@
+---
+admin-client:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.10
+faculty-client:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.7
+juiceshop-app:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.11
+postgres-db:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.12
+router:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.8
+student-client:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.2
+sw-admin:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.3
+sw-faculty:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.4
+sw-services:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.9
+sw-student:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.5
+waf-proxy:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.6

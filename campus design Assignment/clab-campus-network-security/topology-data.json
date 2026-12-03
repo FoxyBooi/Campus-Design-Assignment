@@ -1,0 +1,545 @@
+{
+  "name": "campus-network-security",
+  "type": "clab",
+  "clab": {
+    "config": {
+      "prefix": "clab",
+      "mgmt": {
+        "network": "clab",
+        "bridge": "br-fdac6391664c",
+        "ipv4-subnet": "172.20.20.0/24",
+        "ipv4-gw": "172.20.20.1",
+        "ipv6-subnet": "3fff:172:20:20::/64",
+        "ipv6-gw": "3fff:172:20:20::1",
+        "external-access": true,
+        "ipam": {
+          "provider": "containerlab"
+        }
+      }
+    }
+  },
+  "ssh-pub-keys": [],
+  "nodes": {
+    "admin-client": {
+      "index": "0",
+      "shortname": "admin-client",
+      "longname": "clab-campus-network-security-admin-client",
+      "fqdn": "admin-client.campus-network-security.io",
+      "group": "",
+      "labdir": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/clab-campus-network-security/admin-client",
+      "kind": "linux",
+      "image": "alpine:latest",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.10",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::a",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-fdac6391664c",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/clab-campus-network-security/admin-client",
+        "clab-node-longname": "clab-campus-network-security-admin-client",
+        "clab-node-name": "admin-client",
+        "clab-node-type": "",
+        "clab-owner": "foxybooi",
+        "clab-topo-file": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/lab.clab.yml",
+        "containerlab": "campus-network-security"
+      },
+      "port-bindings": [
+      ]
+    },
+    "faculty-client": {
+      "index": "1",
+      "shortname": "faculty-client",
+      "longname": "clab-campus-network-security-faculty-client",
+      "fqdn": "faculty-client.campus-network-security.io",
+      "group": "",
+      "labdir": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/clab-campus-network-security/faculty-client",
+      "kind": "linux",
+      "image": "alpine:latest",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.7",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::7",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-fdac6391664c",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/clab-campus-network-security/faculty-client",
+        "clab-node-longname": "clab-campus-network-security-faculty-client",
+        "clab-node-name": "faculty-client",
+        "clab-node-type": "",
+        "clab-owner": "foxybooi",
+        "clab-topo-file": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/lab.clab.yml",
+        "containerlab": "campus-network-security"
+      },
+      "port-bindings": [
+      ]
+    },
+    "juiceshop-app": {
+      "index": "2",
+      "shortname": "juiceshop-app",
+      "longname": "clab-campus-network-security-juiceshop-app",
+      "fqdn": "juiceshop-app.campus-network-security.io",
+      "group": "",
+      "labdir": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/clab-campus-network-security/juiceshop-app",
+      "kind": "linux",
+      "image": "custom-juiceshop:latest",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.11",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::b",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-fdac6391664c",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/clab-campus-network-security/juiceshop-app",
+        "clab-node-longname": "clab-campus-network-security-juiceshop-app",
+        "clab-node-name": "juiceshop-app",
+        "clab-node-type": "",
+        "clab-owner": "foxybooi",
+        "clab-topo-file": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/lab.clab.yml",
+        "containerlab": "campus-network-security"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 3000,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "postgres-db": {
+      "index": "3",
+      "shortname": "postgres-db",
+      "longname": "clab-campus-network-security-postgres-db",
+      "fqdn": "postgres-db.campus-network-security.io",
+      "group": "",
+      "labdir": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/clab-campus-network-security/postgres-db",
+      "kind": "linux",
+      "image": "postgres:15-alpine",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.12",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::c",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-fdac6391664c",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/clab-campus-network-security/postgres-db",
+        "clab-node-longname": "clab-campus-network-security-postgres-db",
+        "clab-node-name": "postgres-db",
+        "clab-node-type": "",
+        "clab-owner": "foxybooi",
+        "clab-topo-file": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/lab.clab.yml",
+        "containerlab": "campus-network-security"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 5432,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "router": {
+      "index": "4",
+      "shortname": "router",
+      "longname": "clab-campus-network-security-router",
+      "fqdn": "router.campus-network-security.io",
+      "group": "",
+      "labdir": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/clab-campus-network-security/router",
+      "kind": "linux",
+      "image": "alpine:latest",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.8",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::8",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-fdac6391664c",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/clab-campus-network-security/router",
+        "clab-node-longname": "clab-campus-network-security-router",
+        "clab-node-name": "router",
+        "clab-node-type": "",
+        "clab-owner": "foxybooi",
+        "clab-topo-file": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/lab.clab.yml",
+        "containerlab": "campus-network-security"
+      },
+      "port-bindings": [
+      ]
+    },
+    "student-client": {
+      "index": "5",
+      "shortname": "student-client",
+      "longname": "clab-campus-network-security-student-client",
+      "fqdn": "student-client.campus-network-security.io",
+      "group": "",
+      "labdir": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/clab-campus-network-security/student-client",
+      "kind": "linux",
+      "image": "alpine:latest",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.2",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::2",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-fdac6391664c",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/clab-campus-network-security/student-client",
+        "clab-node-longname": "clab-campus-network-security-student-client",
+        "clab-node-name": "student-client",
+        "clab-node-type": "",
+        "clab-owner": "foxybooi",
+        "clab-topo-file": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/lab.clab.yml",
+        "containerlab": "campus-network-security"
+      },
+      "port-bindings": [
+      ]
+    },
+    "sw-admin": {
+      "index": "6",
+      "shortname": "sw-admin",
+      "longname": "clab-campus-network-security-sw-admin",
+      "fqdn": "sw-admin.campus-network-security.io",
+      "group": "",
+      "labdir": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/clab-campus-network-security/sw-admin",
+      "kind": "linux",
+      "image": "alpine:latest",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.3",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::3",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-fdac6391664c",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/clab-campus-network-security/sw-admin",
+        "clab-node-longname": "clab-campus-network-security-sw-admin",
+        "clab-node-name": "sw-admin",
+        "clab-node-type": "",
+        "clab-owner": "foxybooi",
+        "clab-topo-file": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/lab.clab.yml",
+        "containerlab": "campus-network-security"
+      },
+      "port-bindings": [
+      ]
+    },
+    "sw-faculty": {
+      "index": "7",
+      "shortname": "sw-faculty",
+      "longname": "clab-campus-network-security-sw-faculty",
+      "fqdn": "sw-faculty.campus-network-security.io",
+      "group": "",
+      "labdir": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/clab-campus-network-security/sw-faculty",
+      "kind": "linux",
+      "image": "alpine:latest",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.4",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::4",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-fdac6391664c",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/clab-campus-network-security/sw-faculty",
+        "clab-node-longname": "clab-campus-network-security-sw-faculty",
+        "clab-node-name": "sw-faculty",
+        "clab-node-type": "",
+        "clab-owner": "foxybooi",
+        "clab-topo-file": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/lab.clab.yml",
+        "containerlab": "campus-network-security"
+      },
+      "port-bindings": [
+      ]
+    },
+    "sw-services": {
+      "index": "8",
+      "shortname": "sw-services",
+      "longname": "clab-campus-network-security-sw-services",
+      "fqdn": "sw-services.campus-network-security.io",
+      "group": "",
+      "labdir": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/clab-campus-network-security/sw-services",
+      "kind": "linux",
+      "image": "alpine:latest",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.9",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::9",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-fdac6391664c",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/clab-campus-network-security/sw-services",
+        "clab-node-longname": "clab-campus-network-security-sw-services",
+        "clab-node-name": "sw-services",
+        "clab-node-type": "",
+        "clab-owner": "foxybooi",
+        "clab-topo-file": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/lab.clab.yml",
+        "containerlab": "campus-network-security"
+      },
+      "port-bindings": [
+      ]
+    },
+    "sw-student": {
+      "index": "9",
+      "shortname": "sw-student",
+      "longname": "clab-campus-network-security-sw-student",
+      "fqdn": "sw-student.campus-network-security.io",
+      "group": "",
+      "labdir": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/clab-campus-network-security/sw-student",
+      "kind": "linux",
+      "image": "alpine:latest",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.5",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::5",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-fdac6391664c",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/clab-campus-network-security/sw-student",
+        "clab-node-longname": "clab-campus-network-security-sw-student",
+        "clab-node-name": "sw-student",
+        "clab-node-type": "",
+        "clab-owner": "foxybooi",
+        "clab-topo-file": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/lab.clab.yml",
+        "containerlab": "campus-network-security"
+      },
+      "port-bindings": [
+      ]
+    },
+    "waf-proxy": {
+      "index": "10",
+      "shortname": "waf-proxy",
+      "longname": "clab-campus-network-security-waf-proxy",
+      "fqdn": "waf-proxy.campus-network-security.io",
+      "group": "",
+      "labdir": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/clab-campus-network-security/waf-proxy",
+      "kind": "linux",
+      "image": "custom-waf:latest",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.6",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::6",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-fdac6391664c",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/clab-campus-network-security/waf-proxy",
+        "clab-node-longname": "clab-campus-network-security-waf-proxy",
+        "clab-node-name": "waf-proxy",
+        "clab-node-type": "",
+        "clab-owner": "foxybooi",
+        "clab-topo-file": "/run/media/foxybooi/EBFF-7F73/School/COMP 2006 - Network Design/labs/campus design Assignment/lab.clab.yml",
+        "containerlab": "campus-network-security"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 8080,
+          "protocol": "tcp"
+        }
+      ]
+    }
+  },
+  "links": [
+    {
+      "endpoints": {
+        "a": {
+          "node": "student-client",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:02:f3:ad",
+          "peer": "z"
+        },
+        "z": {
+          "node": "sw-student",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:0e:3a:28",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "sw-student",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:6e:f0:bf",
+          "peer": "z"
+        },
+        "z": {
+          "node": "router",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:56:85:f5",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "faculty-client",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:49:d5:49",
+          "peer": "z"
+        },
+        "z": {
+          "node": "sw-faculty",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:01:c0:1a",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "sw-faculty",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:c3:cd:ec",
+          "peer": "z"
+        },
+        "z": {
+          "node": "router",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:56:0c:90",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "admin-client",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:f1:3b:29",
+          "peer": "z"
+        },
+        "z": {
+          "node": "sw-admin",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:18:7e:7e",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "sw-admin",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:79:2d:47",
+          "peer": "z"
+        },
+        "z": {
+          "node": "router",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:40:8f:d5",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "waf-proxy",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:6d:01:6e",
+          "peer": "z"
+        },
+        "z": {
+          "node": "sw-services",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:3a:64:4b",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "juiceshop-app",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:cd:7c:f7",
+          "peer": "z"
+        },
+        "z": {
+          "node": "sw-services",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:36:4d:31",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "postgres-db",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:ba:1d:d7",
+          "peer": "z"
+        },
+        "z": {
+          "node": "sw-services",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:b7:5d:11",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "sw-services",
+          "interface": "eth4",
+          "mac": "aa:c1:ab:82:1f:f2",
+          "peer": "z"
+        },
+        "z": {
+          "node": "router",
+          "interface": "eth4",
+          "mac": "aa:c1:ab:f8:24:45",
+          "peer": "a"
+        }
+      }
+    }
+  ]
+}

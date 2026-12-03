@@ -57,4 +57,6 @@ docker exec -it clab-campus-network-security-student-client nc -zv -w 3 10.10.40
 
 ### 4. Destroy
 
+```
 sudo clab deploy -t lab.clab.yml
+```

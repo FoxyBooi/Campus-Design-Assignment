@@ -2,7 +2,9 @@
 
 ### 1. Download
 
+```
 git clone https://github.com/FoxyBooi/Campus-Design-Assignment
+```
 
 ### 2. Build The Images (from downloaded directory)
 
